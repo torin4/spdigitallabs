@@ -34,6 +34,8 @@ sys.path.insert(0, HERE)
 
 import about, blog, caloriecount, dailyallowance, hanjo, lift, perapera, strata, surfwindow, tuck, understory, soracast  # noqa: E402
 
-for module in (caloriecount, dailyallowance, hanjo, lift, perapera, strata, surfwindow, tuck, understory, soracast, blog, about):
+# perapera is hidden while its Supabase project is paused; add it back here,
+# to blog.py and to the homepages and sitemap to bring it back.
+for module in (caloriecount, dailyallowance, hanjo, lift, strata, surfwindow, tuck, understory, soracast, blog, about):
     module.build(ROOT)
 print("Rebuilt app pages in", ROOT)

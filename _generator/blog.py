@@ -18,12 +18,12 @@ from blog_posts_lift import POSTS as LIFT_POSTS
 from blog_posts_perapera import POSTS as PERAPERA_POSTS
 from blog_posts_tuck import POSTS as TUCK_POSTS
 
-POSTS = [{"app": "dailyallowance", **p} for p in DAILYALLOWANCE_POSTS] + HANJO_POSTS + TUCK_POSTS + PERAPERA_POSTS + LIFT_POSTS
+POSTS = [{"app": "dailyallowance", **p} for p in DAILYALLOWANCE_POSTS] + HANJO_POSTS + TUCK_POSTS + LIFT_POSTS  # PERAPERA_POSTS hidden while its Supabase project is paused
 
 SITE = "https://spdigitallabs.app"
 AUTHOR = {"@type": "Person", "name": "Joseph Suzuki-Parker", "url": SITE + "/"}
 BLOG_TITLE = "Blog"
-BLOG_DESCRIPTION = "Guides from every SP Digital Labs app: everyday money, reading Genesis in its history, journaling, surf in Shonan and Chiba, planning a house in Japan, the Mac clipboard, advanced Japanese, and logging your training."
+BLOG_DESCRIPTION = "Guides from every SP Digital Labs app: everyday money, reading Genesis in its history, journaling, surf in Shonan and Chiba, planning a house in Japan, the Mac clipboard, and logging your training."
 
 # The hub lists every app's posts, in the homepage's order. Posts for the apps
 # in APPS live here; the others live on their app's own site and are listed
@@ -35,7 +35,7 @@ APP_GROUPS = [
     ("surfwindow", "Surf Window", "/surfwindow/", "Surf guides for Shonan and Chiba, in Japanese", "surfwindow.jp"),
     ("hanjo", "Hanjo", "/hanjo/", "Planning a house in Japan", None),
     ("tuck", "Tuck", "/tuck/", "The clipboard on a Mac", None),
-    ("perapera", "PeraPera", "/perapera/", "Japanese for learners who are already good", None),
+    # ("perapera", "PeraPera", "/perapera/", "Japanese for learners who are already good", None),  # hidden while paused
     ("lift", "Lift", "/lift/", "Logging your training", None),
 ]
 
@@ -256,7 +256,7 @@ def index_page(posts):
     extra = ld(blog_ld) + ld(crumbs_ld([("Home", "/"), ("Blog", path)]))
     body = f'''<section class="blog-intro" aria-labelledby="blog-title">
   <h1 id="blog-title">Blog</h1>
-  <p class="lede">Guides and notes from every app: everyday money, reading Genesis with its history, journaling, surfing in Shonan and Chiba, planning a house in Japan, the Mac clipboard, advanced Japanese, and logging your training. Written by Joseph Suzuki&#8209;Parker.</p>
+  <p class="lede">Guides and notes from every app: everyday money, reading Genesis with its history, journaling, surfing in Shonan and Chiba, planning a house in Japan, the Mac clipboard, and logging your training. Written by Joseph Suzuki&#8209;Parker.</p>
   <nav class="blog-jump" aria-label="Jump to an app">{"".join(jump)}</nav>
 </section>
 
