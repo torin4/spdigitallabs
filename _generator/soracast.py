@@ -7,7 +7,7 @@ PRIVACY = f'''
 <h1>Privacy Policy</h1>
 <p class="updated">Last updated: November 30, 2026</p>
 
-<p>SoraCast is an iPhone and Android app, with home screen widgets, made by SP Digital Labs, the name under which Joseph Suzuki-Parker, an independent developer based in Japan, publishes apps ("we", "us"). This policy explains what the app uses, where it goes, and the choices you have.</p>
+<p>SoraCast is an iPhone app, with home screen widgets, made by SP Digital Labs, the name under which Joseph Suzuki-Parker, an independent developer based in Japan, publishes apps ("we", "us"). This policy explains what the app uses, where it goes, and the choices you have.</p>
 
 <div class="card">
   <p><strong>The short version:</strong> to show your weather, the app sends your approximate location (rounded to about 1 km) to our server, which asks a weather service for the forecast. We don't store your location, and the app has no account, no analytics, no ads and no tracking.</p>
@@ -17,6 +17,7 @@ PRIVACY = f'''
 <ul>
   <li><strong>Approximate location:</strong> with your permission, the app reads your location at low accuracy and rounds it to two decimal places (about 1 km) before it leaves your phone. It is sent each time the forecast is refreshed.</li>
   <li><strong>Your settings:</strong> the language of the app, and whether you've said you are sensitive to pollen or heat, are sent with the location so the forecast is scored for you.</li>
+  <li><strong>Places you search for:</strong> if you look up a city, what you type is sent to our server to find matching places. The weather for a saved place is fetched with that place's coordinates instead of your location.</li>
 </ul>
 <p>We don't ask for your name, email address or any account, and we don't collect contacts, photos, identifiers for advertising or anything else.</p>
 
@@ -27,7 +28,7 @@ PRIVACY = f'''
 <h2>What stays on your phone</h2>
 <ul>
   <li>The last forecast, so the app opens instantly and works offline. It is shared with the app's own widgets on your phone.</li>
-  <li>Your settings.</li>
+  <li>Your settings and the places you've saved.</li>
 </ul>
 <p>Deleting the app removes them.</p>
 
@@ -39,7 +40,7 @@ PRIVACY = f'''
 <ul>
   <li><strong>Vercel</strong>, which hosts our server. <a href="https://vercel.com/legal/privacy-policy">Vercel privacy</a></li>
   <li><strong>Apple (WeatherKit)</strong>, which provides the forecast and next-hour rain. It receives the rounded location from our server, not from your phone, so it doesn't see your IP address. <a href="https://www.apple.com/legal/privacy/">Apple privacy</a></li>
-  <li><strong>Open-Meteo</strong>, which provides air quality data. It also receives only the rounded location, from our server. <a href="https://open-meteo.com/en/terms">Open-Meteo terms</a></li>
+  <li><strong>Open-Meteo</strong>, which provides air quality data and the city search. It receives only the rounded location or the search text, from our server, never your IP address. Neither is stored by us. <a href="https://open-meteo.com/en/terms">Open-Meteo terms</a></li>
   <li><strong>JMA</strong> and <strong>GSI</strong> (Japan) or <strong>NOAA</strong> and <strong>USGS</strong> (United States), government agencies, as described above, only if you open the radar. <a href="https://www.jma.go.jp/jma/en/copyright.html">JMA terms</a> · <a href="https://www.gsi.go.jp/ENGLISH/page_e30286.html">GSI terms</a></li>
 </ul>
 
@@ -48,11 +49,11 @@ PRIVACY = f'''
 
 <h2>Your choices</h2>
 <ul>
-  <li>You can turn location off for the app at any time in your phone's settings. The app then can't load a forecast for where you are.</li>
-  <li>On iPhone, the app asks for approximate location only. If you have given it precise location, it still rounds before sending.</li>
+  <li>You can turn location off for the app at any time in your phone's settings. The app then can't load a forecast for where you are, but you can still choose a place by name.</li>
+  <li>The app asks for approximate location only. If you have given it precise location, it still rounds before sending.</li>
   <li>Deleting the app removes everything it kept on your phone. We hold nothing about you to delete.</li>
 </ul>
-<p>If you have chosen to share analytics with app developers in your phone's settings, Apple or Google may give us crash reports and usage statistics that do not identify you. You can turn this off in your phone's privacy settings.</p>
+<p>If you have chosen to share analytics with app developers in your phone's settings, Apple may give us crash reports and usage statistics that do not identify you. You can turn this off in your phone's privacy settings.</p>
 
 <h2>Children</h2>
 <p>The app is not directed at children and collects no information that identifies anyone.</p>
@@ -77,7 +78,7 @@ SUPPORT = f'''
 <h2>Location</h2>
 
 <h3>The app says location is off</h3>
-<p>The app needs your approximate location to show your weather. On iPhone, open Settings &gt; Privacy &amp; Security &gt; Location Services, make sure Location Services is on, then choose this app and select While Using the App. On Android, open Settings &gt; Location, turn it on, then allow location for this app. The app's Open Settings button takes you there.</p>
+<p>The app needs your approximate location to show your weather. On iPhone, open Settings &gt; Privacy &amp; Security &gt; Location Services, make sure Location Services is on, then choose this app and select While Using the App. The app's Open Settings button takes you there.</p>
 
 <h3>Why approximate location?</h3>
 <p>Weather doesn't change from one street to the next, so the app rounds your location to about 1 km before sending it. Precise location is never needed.</p>
@@ -91,12 +92,12 @@ SUPPORT = f'''
 <p>Each time you open the app, and when you pull down on the screen. Widgets update through the day as your phone allows, and switch from today to tomorrow on their own in the evening.</p>
 
 <h3>Where does the data come from?</h3>
-<p>Forecasts and next-hour rain come from Apple Weather. Air quality comes from Open-Meteo (CC BY 4.0). The radar is the Japan Meteorological Agency's precipitation nowcast, on a base map from the Geospatial Information Authority of Japan.</p>
+<p>Forecasts and next-hour rain come from Apple Weather. Air quality and the city search come from Open-Meteo (CC BY 4.0; place names from GeoNames). The radar comes from the Japan Meteorological Agency in Japan, on a base map from the Geospatial Information Authority of Japan, and from NOAA in the United States, on a base map from the USGS.</p>
 
 <h2>Widgets</h2>
 
 <h3>How do I add a widget?</h3>
-<p>On iPhone, touch and hold your Home Screen, tap Edit &gt; Add Widget, and choose the app. On Android, touch and hold your home screen, tap Widgets, and choose one of the app's widgets. Open the app once first so the widget has a forecast to show.</p>
+<p>On iPhone, touch and hold your Home Screen, tap Edit &gt; Add Widget, and choose the app. Open the app once first so the widget has a forecast to show.</p>
 
 <h3>The widget is blank or out of date</h3>
 <p>Open the app to refresh it. If location is off, the widget can't update.</p>
@@ -104,7 +105,7 @@ SUPPORT = f'''
 <p>For how your location is handled, read our <a href="/soracast/privacy.html">Privacy Policy</a>.</p>
 '''
 
-OVERVIEW = hero("soracast", "iPhone and Android app",
+OVERVIEW = hero("soracast", "iPhone app",
     "The weather that matters next.",
     "Most weather apps show you now, or ten days you can't plan around. This one shows the one thing worth acting on next: an umbrella this afternoon, a coat tonight, sun protection tomorrow. Made in Japan, for anywhere.",
     '<span class="label">Coming soon to the App Store</span>') + f"""
@@ -132,7 +133,7 @@ OVERVIEW = hero("soracast", "iPhone and Android app",
 """
 
 PAGES = {
-    "index.html": ("SoraCast", "The one thing worth acting on next: rain, cold, heat, air quality and more, for Japan.", OVERVIEW, "en", "wrap app-page"),
+    "index.html": ("SoraCast", "The one thing worth acting on next: rain, cold, heat, air quality and more. A weather app for iPhone, coming soon to the App Store.", OVERVIEW, "en", "wrap app-page"),
     "support.html": ("Support", "Help with location, the forecast and widgets.", SUPPORT, "en", "wrap page"),
     "privacy.html": ("Privacy Policy", "Your approximate location is used to fetch your forecast and is never stored. No account, ads or tracking.", PRIVACY, "en", "wrap page"),
 }
