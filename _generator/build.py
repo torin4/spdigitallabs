@@ -11,6 +11,7 @@ Writes into the site folder (the parent of _generator/). Generated:
   surfwindow/{index,privacy,terms}.html, plus redirects at privacy-ja.html
     and terms-ja.html (the Surf Window app links them)
   tuck/{index,support,privacy}.html
+  soracast/{index,support,privacy}.html
   lift/{index,support,privacy,terms}.html
   caloriecount/{index,support,privacy,terms,delete-account}.html
   ja/<app>/... : the Japanese twin of each of those pages, except the
@@ -31,8 +32,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 
-import about, blog, caloriecount, dailyallowance, hanjo, lift, perapera, strata, surfwindow, tuck, understory  # noqa: E402
+import about, blog, caloriecount, dailyallowance, hanjo, lift, perapera, strata, surfwindow, tuck, understory, soracast  # noqa: E402
 
-for module in (caloriecount, dailyallowance, hanjo, lift, perapera, strata, surfwindow, tuck, understory, blog, about):
+for module in (caloriecount, dailyallowance, hanjo, lift, perapera, strata, surfwindow, tuck, understory, soracast, blog, about):
     module.build(ROOT)
 print("Rebuilt app pages in", ROOT)

@@ -51,6 +51,14 @@ APPS = {
         "tabs_ja": [("/ja/tuck/support.html", "サポート"), ("/ja/tuck/privacy.html", "プライバシー")],
         "foot_ja": [("/ja/tuck/support.html", "サポート"), ("/ja/tuck/privacy.html", "プライバシーポリシー")],
     },
+    "soracast": {
+        "name": "SoraCast",
+        "icon": "/assets/apps/soracast.png",
+        "tabs": [("/soracast/support.html", "Support"), ("/soracast/privacy.html", "Privacy")],
+        "foot": [("/soracast/support.html", "Support"), ("/soracast/privacy.html", "Privacy Policy")],
+        "tabs_ja": [("/ja/soracast/support.html", "サポート"), ("/ja/soracast/privacy.html", "プライバシー")],
+        "foot_ja": [("/ja/soracast/support.html", "サポート"), ("/ja/soracast/privacy.html", "プライバシーポリシー")],
+    },
     "strata": {
         "name": "Strata",
         "icon": "/assets/apps/strata.png",
