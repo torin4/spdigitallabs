@@ -32,7 +32,7 @@ PRIVACY = f'''
 <p>Deleting the app removes them.</p>
 
 <h2>The radar map</h2>
-<p>When you open the Radar tab, your phone loads the radar images from the <strong>Japan Meteorological Agency</strong> (JMA) and the base map from the <strong>Geospatial Information Authority of Japan</strong> (GSI) directly. Like any website you visit, they receive your IP address and which map area is shown. Your location is used on your phone to center the map and is not sent to them.</p>
+<p>When you open the Radar tab, your phone loads the radar images and base map directly: in Japan from the <strong>Japan Meteorological Agency</strong> (JMA) and the <strong>Geospatial Information Authority of Japan</strong> (GSI), and in the United States from <strong>NOAA</strong> and the <strong>U.S. Geological Survey</strong> (USGS). Like any website you visit, they receive your IP address and which map area is shown. Your location is used on your phone to center the map and is not sent to them.</p>
 
 <h2>Who we share it with</h2>
 <p>Only the services that run the app:</p>
@@ -40,7 +40,7 @@ PRIVACY = f'''
   <li><strong>Vercel</strong>, which hosts our server. <a href="https://vercel.com/legal/privacy-policy">Vercel privacy</a></li>
   <li><strong>Apple (WeatherKit)</strong>, which provides the forecast and next-hour rain. It receives the rounded location from our server, not from your phone, so it doesn't see your IP address. <a href="https://www.apple.com/legal/privacy/">Apple privacy</a></li>
   <li><strong>Open-Meteo</strong>, which provides air quality data. It also receives only the rounded location, from our server. <a href="https://open-meteo.com/en/terms">Open-Meteo terms</a></li>
-  <li><strong>JMA</strong> and <strong>GSI</strong>, Japanese government agencies, as described above, only if you open the radar. <a href="https://www.jma.go.jp/jma/en/copyright.html">JMA terms</a> · <a href="https://www.gsi.go.jp/ENGLISH/page_e30286.html">GSI terms</a></li>
+  <li><strong>JMA</strong> and <strong>GSI</strong> (Japan) or <strong>NOAA</strong> and <strong>USGS</strong> (United States), government agencies, as described above, only if you open the radar. <a href="https://www.jma.go.jp/jma/en/copyright.html">JMA terms</a> · <a href="https://www.gsi.go.jp/ENGLISH/page_e30286.html">GSI terms</a></li>
 </ul>
 
 <h2>Transfers abroad</h2>
@@ -106,7 +106,7 @@ SUPPORT = f'''
 
 OVERVIEW = hero("soracast", "iPhone and Android app",
     "The weather that matters next.",
-    "Most weather apps show you now, or ten days you can't plan around. This one shows the one thing worth acting on next: an umbrella this afternoon, a coat tonight, sun protection tomorrow. Built for Japan.",
+    "Most weather apps show you now, or ten days you can't plan around. This one shows the one thing worth acting on next: an umbrella this afternoon, a coat tonight, sun protection tomorrow. Made in Japan, for anywhere.",
     '<span class="label">Coming soon to the App Store</span>') + f"""
 
 <section aria-labelledby="more-title">
@@ -116,7 +116,7 @@ OVERVIEW = hero("soracast", "iPhone and Android app",
     ('Rain within the hour', '"Rain starts in 20 min" when a shower is on its way, and when it will stop.'),
     ('A sky that matches', 'The background follows the weather and the real sunrise and sunset where you are.'),
     ('Quiet widgets', 'Plain black and white widgets for your home screen, with the day ahead at a glance.'),
-    ('Rain radar', 'Rain clouds over the last two hours and the next hour, from the Japan Meteorological Agency.'),
+    ('Rain radar', 'Rain over the last two hours from the Japan Meteorological Agency in Japan (plus the next hour) and NOAA in the United States.'),
     ('Private', 'No account, no ads and no tracking. Your location is rounded to about 1 km and never stored.'),
 ]) + f"""
 </section>
