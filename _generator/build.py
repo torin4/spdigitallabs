@@ -13,6 +13,8 @@ Writes into the site folder (the parent of _generator/). Generated:
   tuck/{index,support,privacy}.html
   soracast/{index,support,privacy}.html
   lift/{index,support,privacy,terms}.html
+  longmarch/{index,privacy,terms}.html (a game hosted elsewhere; not listed on
+    the homepage or in the sitemap, the pages exist for its sign-in and policies)
   caloriecount/{index,support,privacy,terms,delete-account}.html
   ja/<app>/... : the Japanese twin of each of those pages, except the
     legal notices, which are already in Japanese. Japanese text is in
@@ -32,10 +34,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 
-import about, blog, caloriecount, dailyallowance, hanjo, lift, perapera, strata, surfwindow, tuck, understory, soracast  # noqa: E402
+import about, blog, caloriecount, dailyallowance, hanjo, lift, longmarch, perapera, strata, surfwindow, tuck, understory, soracast  # noqa: E402
 
 # perapera is hidden while its Supabase project is paused; add it back here,
 # to blog.py and to the homepages and sitemap to bring it back.
-for module in (caloriecount, dailyallowance, hanjo, lift, strata, surfwindow, tuck, understory, soracast, blog, about):
+for module in (caloriecount, dailyallowance, hanjo, lift, longmarch, strata, surfwindow, tuck, understory, soracast, blog, about):
     module.build(ROOT)
 print("Rebuilt app pages in", ROOT)

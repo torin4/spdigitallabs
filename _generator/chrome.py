@@ -85,6 +85,14 @@ APPS = {
         "foot_ja": [("https://japanese-app-kappa.vercel.app/privacy.html", "プライバシーポリシー（英語）"), ("https://japanese-app-kappa.vercel.app/terms.html", "利用規約（英語）"),
                  ("https://japanese-app-kappa.vercel.app/tokushoho.html", "特定商取引法に基づく表記")],
     },
+    "longmarch": {
+        "name": "The Long March",
+        "icon": "/assets/apps/longmarch.png",
+        "tabs": [("/longmarch/privacy.html", "Privacy"), ("/longmarch/terms.html", "Terms")],
+        "foot": [("/longmarch/privacy.html", "Privacy Policy"), ("/longmarch/terms.html", "Terms of Use")],
+        "tabs_ja": [("/ja/longmarch/privacy.html", "プライバシー"), ("/ja/longmarch/terms.html", "利用規約")],
+        "foot_ja": [("/ja/longmarch/privacy.html", "プライバシーポリシー"), ("/ja/longmarch/terms.html", "利用規約")],
+    },
     "caloriecount": {
         "name": "Calorie Count",
         "icon": "/assets/apps/caloriecount.png",
