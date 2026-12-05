@@ -1,3 +1,4 @@
+from icons import EXTERNAL
 from chrome import EMAIL_JA, hero, features, feature_rows_wide
 
 SUPPORT_EMAIL_JA = EMAIL_JA.replace('class="email"', 'class="email" data-subject="Tuck support"')
@@ -132,7 +133,7 @@ SUPPORT_JA = f'''
 OVERVIEW_JA = hero("tuck", "Mac アプリ",
     "コピーしたものすべてを、ショートカットひとつで。",
     "Tuck は、目立たずに待機する Mac 用のクリップボードマネージャーです。コピーしたテキスト、ファイル、画像、スクリーンショットを覚えておき、ショートカットを押したときだけ表示します。何文字か入力して Return を押せば、貼り付け完了です。",
-    '<span class="label">Mac App Store で近日公開 · アプリは英語です</span>') + """
+    '<a class="button" href="https://apps.apple.com/app/id6832881292?ct=website">Mac App Store で入手' + EXTERNAL + '</a><span class="label">無料 · macOS 13 以降 · アプリは英語です</span>') + """
 
 <section aria-label="主な機能">
 """ + feature_rows_wide([

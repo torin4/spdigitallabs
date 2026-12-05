@@ -1,3 +1,4 @@
+from icons import EXTERNAL
 from chrome import EMAIL, hero, features, feature_rows_wide, build_pages
 from tuck_ja import PAGES_JA
 
@@ -133,7 +134,7 @@ SUPPORT = f'''
 OVERVIEW = hero("tuck", "Mac app",
     "Everything you copied, one shortcut away.",
     "Tuck is a clipboard manager for Mac that stays out of sight. It remembers the text, files, images and screenshots you copy, and shows them only when you press the shortcut. Type a few letters, press Return, and it's pasted.",
-    '<span class="label">Coming soon to the Mac App Store</span>') + """
+    '<a class="button" href="https://apps.apple.com/app/id6832881292?ct=website">Get Tuck on the Mac App Store' + EXTERNAL + '</a><span class="label">Free · macOS 13 or later</span>') + """
 
 <section aria-label="Main features">
 """ + feature_rows_wide([

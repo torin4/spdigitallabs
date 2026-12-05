@@ -53,7 +53,7 @@ APPS = {
         "shot": ("/assets/screens/hanjo-plan.jpg", "A single-storey 3LDK plan in Hanjo with an LDK, washitsu, bedroom, bath and genkan.", 1440, 900),
     },
     "tuck": {
-        "name": "Tuck", "label": "Mac app · Coming soon", "os": "macOS", "category": "UtilitiesApplication",
+        "name": "Tuck", "label": "Mac app", "os": "macOS", "category": "UtilitiesApplication",
         "blurb": "A clipboard manager for Mac that stays out of sight. It remembers the text, files, images and screenshots you copy, and nothing leaves your Mac.",
         "shot": ("/assets/screens/tuck-history.jpg", "The Tuck panel listing recent clips: text, code, a file and an image.", 1440, 900),
     },

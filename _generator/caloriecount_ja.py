@@ -2,10 +2,10 @@
 caloriecount_policies.py; keep them saying the same. On the privacy policy and terms the English version governs."""
 from chrome import EMAIL_JA, hero, features, feature_rows
 
-OVERVIEW_JA = hero("caloriecount", "近日公開",
+OVERVIEW_JA = hero("caloriecount", "iPhone 版を配信中",
     "減量はシンプル。このアプリもシンプルです。",
     "減量は、むずかしく考えられがちです。消費するより少なく食べれば、体重は減ります。Calorie Count はそれをひとつの数字で表示し、食事の写真からAIがカロリーを見積もります。",
-    '<span class="label">App Store と Google Play で近日公開</span>') + """
+    '<a class="store-badge" href="https://apps.apple.com/app/id6839033824?ct=website"><img src="/assets/badges/app-store-ja.svg" alt="App Store からダウンロード" width="131" height="48"></a><span class="label">無料 · Premium はオプション · Google Play で近日公開</span>') + """
 
 <section aria-label="主な機能">
 """ + feature_rows([
@@ -334,7 +334,7 @@ DELETE_ACCOUNT = """
 """
 
 PAGES_JA = {
-    "index.html": ("Calorie Count", "減量はシンプルです。消費するより少なく食べるだけ。Calorie Count はそれをひとつの数字で表示し、食事の写真からAIがカロリーを見積もります。iPhone と Android で近日公開。", OVERVIEW_JA, "ja", "wrap app-page"),
+    "index.html": ("Calorie Count", "減量はシンプルです。消費するより少なく食べるだけ。Calorie Count はそれをひとつの数字で表示し、食事の写真からAIがカロリーを見積もります。iPhone 版を配信中。Android 版は近日公開。", OVERVIEW_JA, "ja", "wrap app-page"),
     "support.html": ("サポート", "Calorie Count のヘルプ：仕組み、ヘルスケアアプリ、サブスクリプション、お問い合わせ。", SUPPORT, "ja", "wrap page"),
     "privacy.html": ("プライバシーポリシー", "Calorie Count が取得する情報、その利用目的と提供先、お客様が選べること。", PRIVACY, "ja", "wrap page"),
     "terms.html": ("利用規約", "Calorie Count アプリと Premium サブスクリプションの利用規約。", TERMS, "ja", "wrap page"),

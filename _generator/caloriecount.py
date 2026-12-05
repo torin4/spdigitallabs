@@ -2,10 +2,10 @@ from chrome import EMAIL, hero, features, feature_rows, build_pages
 from caloriecount_policies import PRIVACY, TERMS, SUPPORT, DELETE_ACCOUNT, META
 from caloriecount_ja import PAGES_JA
 
-OVERVIEW = hero("caloriecount", "Coming soon",
+OVERVIEW = hero("caloriecount", "Available on iPhone",
     "Weight loss is simple. So is this app.",
     "People make losing weight complicated. You lose weight when you eat less than you burn. Calorie Count shows you that as one number, and AI estimates your meals from a photo.",
-    '<span class="label">Coming soon to the App Store and Google Play</span>') + """
+    '<a class="store-badge" href="https://apps.apple.com/app/id6839033824?ct=website"><img src="/assets/badges/app-store-en.svg" alt="Download on the App Store" width="144" height="48"></a><span class="label">Free · Premium optional · Coming soon to Google Play</span>') + """
 
 <section aria-label="Main features">
 """ + feature_rows([
@@ -42,7 +42,7 @@ OVERVIEW = hero("caloriecount", "Coming soon",
 """
 
 PAGES = {
-    "index.html": ("Calorie Count", "Weight loss is simple: eat less than you burn. Calorie Count shows that as one number, and AI estimates your meals from a photo. Coming soon to iPhone and Android.", OVERVIEW, "en", "wrap app-page"),
+    "index.html": ("Calorie Count", "Weight loss is simple: eat less than you burn. Calorie Count shows that as one number, and AI estimates your meals from a photo. Available on iPhone. Coming soon to Android.", OVERVIEW, "en", "wrap app-page"),
     "support.html": (*META["support"], SUPPORT, "en", "wrap page"),
     "privacy.html": (*META["privacy"], PRIVACY, "en", "wrap page"),
     "terms.html": (*META["terms"], TERMS, "en", "wrap page"),
