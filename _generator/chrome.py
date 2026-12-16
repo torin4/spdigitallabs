@@ -93,6 +93,12 @@ APPS = {
         "tabs_ja": [("/ja/longmarch/privacy.html", "プライバシー"), ("/ja/longmarch/terms.html", "利用規約")],
         "foot_ja": [("/ja/longmarch/privacy.html", "プライバシーポリシー"), ("/ja/longmarch/terms.html", "利用規約")],
     },
+    "cortex": {
+        "name": "Cortex",
+        "icon": "/assets/apps/cortex.png",
+        "tabs": [("/cortex/privacy.html", "Privacy")],
+        "foot": [("/cortex/privacy.html", "Privacy Policy")],
+    },
     "caloriecount": {
         "name": "Calorie Count",
         "icon": "/assets/apps/caloriecount.png",

@@ -10,7 +10,7 @@ Plain static HTML, no build step. Preview locally with `python3 -m http.server` 
 - `style.css`, `email.js` - shared by every page (`email.js` builds the contact address in the browser so it isn't in the page source). Colors, type and spacing follow the SP Digital Labs design system. Every page links it as `/style.css?v=<version>`: when you change `style.css`, bump the version in all pages so browsers don't pair a new page with an old cached stylesheet.
 - `fonts/` - self-hosted M PLUS Rounded 1c (headings) and IBM Plex Mono (labels)
 - `assets/` - the SP logo tile, app icons, store badges and screenshots; `apple-touch-icon.png` is the iPhone home-screen icon
-- One folder per app (`dailyallowance/`, `strata/`, `understory/`, `surfwindow/`, `hanjo/`, `tuck/`, `lift/`, `caloriecount/`, `soracast/`, `longmarch/`) - its home page plus whichever privacy policy, terms, support and account deletion pages it needs. Japanese twins live under `ja/`. All are generated (see below). `longmarch/` is deliberately left off the homepage and sitemap.
+- One folder per app (`dailyallowance/`, `strata/`, `understory/`, `surfwindow/`, `hanjo/`, `tuck/`, `lift/`, `caloriecount/`, `soracast/`, `longmarch/`, `cortex/`) - its home page plus whichever privacy policy, terms, support and account deletion pages it needs. Japanese twins live under `ja/`. All are generated (see below). `longmarch/` and `cortex/` (English only) are deliberately left off the homepage and sitemap.
 - `about/` - the About page
 - `blog/` - the blog, linked from the homepage footer
 - `404.html` - not-found page
