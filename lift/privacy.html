@@ -52,7 +52,7 @@
 
 <main id="main" class="wrap page">
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: November 26, 2026</p>
+<p class="updated">Last updated: December 24, 2026</p>
 
 <p>Lift is a workout log, available as a web app at liftjp.web.app and as apps for iPhone and Android, made by SP Digital Labs, the name under which Joseph Suzuki-Parker, an independent developer based in Japan, publishes apps ("we", "us"). This policy explains what information Lift collects, why, who it is shared with, and the choices you have.</p>
 
@@ -65,9 +65,10 @@
 <h3>If you don't sign in</h3>
 <p>Everything you enter is stored only on your device: in your browser, or inside the app on your phone. We can't see it. That covers:</p>
 <ul>
-  <li><strong>Your routines:</strong> the exercises you add, with their sets, target reps, rest times and weight steps.</li>
-  <li><strong>Your sessions:</strong> the date and length of each workout, the weight and reps of each set, sets you skipped, machine setup notes and any other notes you write.</li>
-  <li><strong>Your body measurements:</strong> bodyweight, and any other values you enter from an InBody result sheet, such as body fat and muscle mass. If you choose to enter them, also your height and sex, which are used only to show the normal ranges for those values.</li>
+  <li><strong>Your routines:</strong> the exercises you add, with their sets, target reps, rest times and weight steps, or a target time for cardio.</li>
+  <li><strong>Your sessions:</strong> the date and length of each workout, the weight and reps of each set, the time and the speed or distance of cardio, sets you skipped, machine setup notes and any other notes you write.</li>
+  <li><strong>Your body measurements:</strong> bodyweight, your waist, values from an InBody result sheet such as body fat and muscle mass, and any metrics you add yourself, with the names and units you give them. If you choose to enter them, also your height and sex, which are used only to show the normal ranges for those values.</li>
+  <li><strong>Your birth year:</strong> only if you choose to enter it. It is used only to work out the target heart rates shown with cardio exercises, and that is done on your device.</li>
   <li><strong>Your settings:</strong> language, rest time and your weekly set targets.</li>
 </ul>
 <p>Like any website, the service that hosts Lift (Google Firebase Hosting) receives your IP address and basic details of the request when the app loads, and keeps them in logs for a limited time for security and reliability.</p>
@@ -75,9 +76,9 @@
 <h3>If you sign in</h3>
 <ul>
   <li><strong>Your account:</strong> Firebase Authentication receives your email address, name and profile picture from Google and creates a user ID. If you sign in with Apple in the iPhone app, it receives your name and an email address from Apple instead; if you choose Hide My Email, that is a private relay address that Apple forwards to you. If you sign in with an email address, Firebase Authentication stores that address and a protected (hashed) form of your password, and sends you emails to verify the address and to reset the password when you ask. Lift itself shows only your email address, in Settings. We never see your Google or Apple password, or your Lift password.</li>
-  <li><strong>Your log:</strong> the routines, sessions, body measurements and settings listed above are stored in Cloud Firestore under your user ID. Access rules allow only your own signed-in account to read or change them.</li>
+  <li><strong>Your log:</strong> the routines, sessions, body measurements, birth year and settings listed above are stored in Cloud Firestore under your user ID. Access rules allow only your own signed-in account to read or change them.</li>
   <li><strong>If you subscribe to Lift Pro:</strong> whether your subscription is active and a Stripe customer ID are stored with your user ID, along with a count of the workouts you have generated this month. Your card details go straight to Stripe; we never see or store them.</li>
-  <li><strong>If you generate a workout:</strong> the choices you tap (goal, focus, target muscles, time, equipment, experience), anything you type in the optional note, the names of the exercises in your library, including ones you added yourself, and which of them you have logged most often (up to 12, without counts or weights, so the AI can favour exercises you already do) are sent to Anthropic so its AI model can write the routine. If you choose "My last workout", a summary of the workouts you logged in the past seven days (up to six) is sent too: for each one, how many days ago it was, its name and length, and for each exercise its name, muscle group and equipment, how many sets you did, your typical reps, how many sets fell short of your target, and any note you wrote on that exercise. Your sessions are sent only when you choose "My last workout". Weights, body measurements, your name and email address are never sent. We don't keep a copy of what you send or of the routine, other than the routine you choose to save in your log.</li>
+  <li><strong>If you generate a workout:</strong> the choices you tap (goal, focus, target muscles, time, equipment, experience), anything you type in the optional note, the names of the exercises in your library, including ones you added yourself, and which of them you have logged most often (up to 12, without counts or weights, so the AI can favour exercises you already do) are sent to Anthropic so its AI model can write the routine. If you choose "My last workout", a summary of the workouts you logged in the past seven days (up to six) is sent too: for each one, how many days ago it was, its name and length, and for each exercise its name, muscle group and equipment, how many sets you did, your typical reps, how many sets fell short of your target, and any note you wrote on that exercise. Your sessions are sent only when you choose "My last workout". Weights, cardio speeds and distances, body measurements, your height, sex and birth year, your name and your email address are never sent. We don't keep a copy of what you send or of the routine, other than the routine you choose to save in your log.</li>
 </ul>
 
 <h2>Body measurements</h2>
