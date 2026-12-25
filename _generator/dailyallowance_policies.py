@@ -2,12 +2,12 @@
 
 PRIVACY = '''
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: November 11, 2026</p>
+<p class="updated">Last updated: December 25, 2026</p>
 
 <p>Daily Allowance is a budgeting app for iPhone and Android, made by SP Digital Labs, the name under which Joseph Suzuki-Parker, an independent developer based in Japan, publishes apps ("we", "us"). This policy explains what information the app collects, why, who it is shared with, and the choices you have.</p>
 
 <div class="card">
-  <p><strong>The short version:</strong> we collect what the app needs to work: your account, the budget you enter, and your subscription status. We don't show ads, sell your data, or track you across other apps and websites. Your spending is only sent to an AI provider when you ask for an AI report or question, and only after you agree. You can delete your account and data from inside the app at any time.</p>
+  <p><strong>The short version:</strong> we collect what the app needs to work: your account, the budget you enter, and your subscription status. We don't show ads, sell your data, or track you across other apps and websites. Your spending, or a picture you choose, is only sent to an AI provider when you ask for an AI report, a question or a picture import, and only after you agree. You can delete your account and data from inside the app at any time.</p>
 </div>
 
 <h2>Information we collect</h2>
@@ -32,17 +32,19 @@ PRIVACY = '''
   <li>We never receive your card or payment details. Apple and Google handle payment.</li>
 </ul>
 
-<h3>AI reports and questions (Premium)</h3>
+<h3>AI reports, questions and picture import (Premium)</h3>
 <ul>
   <li>When you ask for an AI spending report or ask a question about your spending, the app sends your spending totals by category and month, your recurring entries, and the transactions needed to answer, including their labels. Your name and email are not sent.</li>
+  <li>When you <strong>import from a picture</strong>, such as a receipt or a screenshot, the app sends that picture so the transactions can be read from it. The picture is not stored. You check the rows it finds, and the app saves only the ones you keep.</li>
   <li>We keep your <strong>saved reports</strong> so you can see them again. Questions and answers are not stored on our servers.</li>
-  <li>We record <strong>how many reports and questions you use each month</strong>, and their processing size and cost, to apply the monthly limits.</li>
+  <li>We record <strong>how many reports, questions and picture imports you use each month</strong>, and their processing size and cost, to apply the monthly limits.</li>
 </ul>
 
 <h3>Usage and device information</h3>
 <ul>
-  <li><strong>iPhone:</strong> the app does not collect analytics, advertising identifiers or device identifiers.</li>
+  <li><strong>iPhone:</strong> the app does not collect analytics or advertising identifiers.</li>
   <li><strong>Android:</strong> the app includes Firebase Analytics, which collects anonymous usage statistics such as which screens are used. It is not used for advertising.</li>
+  <li><strong>Crash reports (iPhone and Android):</strong> if the app crashes, Firebase Crashlytics sends a crash report with the device model, system version, app version and an installation ID. It does not include your budget, name or email. We use it only to fix bugs.</li>
   <li><strong>Camera:</strong> used only to scan a budget invite QR code. Images are processed on your device and never saved or sent.</li>
   <li><strong>Home screen widget:</strong> shows your Daily Balance from data stored on your device.</li>
 </ul>
@@ -52,7 +54,8 @@ PRIVACY = '''
   <li>To run the app: work out your daily allowance, show your balance and analytics, and keep your data in sync across your devices.</li>
   <li>To let you share a budget with the people you invite.</li>
   <li>To check purchases with Apple or Google and unlock Premium.</li>
-  <li>To create AI reports and answers when you ask for them.</li>
+  <li>To create AI reports and answers, and read pictures you import, when you ask.</li>
+  <li>To find and fix crashes.</li>
   <li>To answer your support requests and keep the service secure.</li>
 </ul>
 <p>We don't use your information for advertising, and we don't sell it.</p>
@@ -63,10 +66,10 @@ PRIVACY = '''
 <h2>Who we share it with</h2>
 <p>We share information only with the services that run the app:</p>
 <ul>
-  <li><strong>Google Firebase</strong> (Authentication, Cloud Firestore, Cloud Functions; Analytics on Android only), which stores and processes data for us. <a href="https://firebase.google.com/support/privacy">Firebase privacy</a></li>
+  <li><strong>Google Firebase</strong> (Authentication, Cloud Firestore, Cloud Functions, Crashlytics; Analytics on Android only), which stores and processes data for us. <a href="https://firebase.google.com/support/privacy">Firebase privacy</a></li>
   <li><strong>Apple</strong>, for Sign in with Apple and App Store purchases. <a href="https://www.apple.com/legal/privacy/">Apple privacy</a></li>
   <li><strong>Google</strong>, for Google Sign-In and Google Play purchases. <a href="https://policies.google.com/privacy">Google privacy</a></li>
-  <li><strong>Anthropic</strong> (Claude), only for AI reports and questions you request, after you agree. Anthropic does not use this data to train its models. <a href="https://www.anthropic.com/legal/privacy">Anthropic privacy</a></li>
+  <li><strong>Anthropic</strong> (Claude), only for AI reports, questions and picture imports you request, after you agree. Anthropic does not use this data to train its models. <a href="https://www.anthropic.com/legal/privacy">Anthropic privacy</a></li>
   <li><strong>People you share a budget with</strong> can see that budget's entries and your email address.</li>
 </ul>
 <p>We may also disclose information if the law requires it.</p>
